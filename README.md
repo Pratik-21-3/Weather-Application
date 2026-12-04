@@ -1,16 +1,104 @@
-# React + Vite
+# Weather Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Introduction
 
-Currently, two official plugins are available:
+The Weather Application is a web-based application developed using React. It allows users to check the current weather information of different cities using the OpenWeatherMap API. Users can select a city, view its temperature, and switch between Celsius and Fahrenheit.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application also includes Home, About, and Contact pages for easy navigation and additional information.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- View current weather information.
+- Select different cities using a dropdown menu.
+- Switch between Celsius and Fahrenheit.
+- Save the selected temperature unit using Local Storage.
+- Navigate between Home, About, and Contact pages.
+- Submit a contact form with name, email, phone number, and message.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** – Building the user interface.
+- **Vite** – Development and build tool.
+- **JavaScript** – Application functionality.
+- **React Router** – Navigation between pages.
+- **Axios** – Making API requests.
+- **OpenWeatherMap API** – Retrieving weather information.
+- **Local Storage** – Saving the selected temperature unit.
+- **HTML and CSS** – Structuring and styling the application.
+
+## Project Structure
+
+```text
+weather-app/
+│
+├── public/
+├── src/
+│   ├── Home.jsx
+│   ├── About.jsx
+│   ├── Contact.jsx
+│   ├── Navbar.jsx
+│   ├── App.jsx
+│   └── App.css
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── .gitignore
+└── README.md
+```
+
+## Installation and Setup
+
+Follow these steps to run the application on your local computer.
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd weather-app
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure the API Key
+
+Create a `.env` file in the root directory and add your OpenWeatherMap API key:
+
+```env
+VITE_WEATHER_API_KEY=your_api_key
+```
+
+### 5. Run the Application
+
+```bash
+npm run dev
+```
+
+Open the local development URL displayed in the terminal to access the application.
+
+## API Integration
+
+This application uses the OpenWeatherMap Current Weather API to retrieve weather information based on the selected city.
+
+API Documentation: https://openweathermap.org/api
+
+## Application Pages
+
+**Home Page:** Allows users to select a city, view its current temperature, and switch between Celsius and Fahrenheit.
+
+**About Page:** Provides an introduction to the application and information about the technologies used.
+
+**Contact Page:** Provides a form where users can enter their details and submit a message.
+
+## Author
+
+Pratik Bhandari
